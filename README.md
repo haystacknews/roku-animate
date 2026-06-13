@@ -59,8 +59,6 @@ end sub
 
 Copy the file `src/source/animate.bs` into your project.
 
-> TODO: Upload to `ropm`
-
 # Documentation
 
 ## Defining targets
